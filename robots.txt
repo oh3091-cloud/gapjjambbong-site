@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gapjjambbong.com/sitemap.xml
