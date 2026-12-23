@@ -8,7 +8,7 @@
   갑짬뽕 공식 브랜드 페이지 (2026-12-23 6차 — 공휴일 브레이크타임 없음 반영)
   ============================================================
   · 외부 배포 전 `README-deploy.md`의 체크리스트를 먼저 확인하세요.
-  · 도메인 적용(2026-12-23 대표 확정): https://gapjjambbong.com
+  · 도메인: 네이버 서치어드바이저는 서브경로 등록 불가(호스트 단위) → 2026-12-23부터 임시 주소 https://oh3091-cloud.github.io/gapjjambbong-site/ 로 서비스 (확정 도메인 gapjjambbong.com 등록·연결 시 일괄 되돌림)
       canonical / og:url / og:image / twitter:image / JSON-LD @id·url
   · 공식 로고(2026-12-23 대표 제공): assets/logo-gold-horizontal.png (마스터)
       HTML 내장은 경량본 assets/logo-gold-horizontal-web.png — build.py가 data URI로 치환
@@ -25,7 +25,7 @@
 <meta name="robots" content="index,follow">
 
 <!-- canonical -->
-<link rel="canonical" href="https://gapjjambbong.com/">
+<link rel="canonical" href="https://oh3091-cloud.github.io/gapjjambbong-site/">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
@@ -33,15 +33,15 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="갑짬뽕 | 갑의 품질, 갑의 짬뽕.">
 <meta property="og:description" content="갑오징어 짬뽕 전문 브랜드 갑짬뽕. 용인 본점·오산점 직영. 대표 메뉴 갑짬뽕·갑짜장 15,000원. 네이버 플레이스 리뷰 13,908건(2026.12.23 기준). 수원 오목천점 2027년 2월 오픈 예정.">
-<meta property="og:url" content="https://gapjjambbong.com/">
-<meta property="og:image" content="https://gapjjambbong.com/assets/og-image.jpg">
+<meta property="og:url" content="https://oh3091-cloud.github.io/gapjjambbong-site/">
+<meta property="og:image" content="https://oh3091-cloud.github.io/gapjjambbong-site/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="갑짬뽕 — 갑의 품질, 갑의 짬뽕.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="갑짬뽕 | 갑의 품질, 갑의 짬뽕.">
 <meta name="twitter:description" content="갑오징어 짬뽕 전문 브랜드 갑짬뽕. 용인 본점·오산점 직영. 대표 메뉴 갑짬뽕·갑짜장 15,000원. 네이버 플레이스 리뷰 13,908건.">
-<meta name="twitter:image" content="https://gapjjambbong.com/assets/og-image.jpg">
+<meta name="twitter:image" content="https://oh3091-cloud.github.io/gapjjambbong-site/assets/og-image.jpg">
 
 <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
 
@@ -334,19 +334,19 @@ a{color:inherit}
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://gapjjambbong.com/#organization",
+      "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#organization",
       "name": "갑짬뽕",
       "legalName": "주식회사 갑짬뽕에프앤비",
       "alternateName": ["형근씨 갑오징어짬뽕", "형근씨갑오징어짬뽕", "GAP JJAM BBONG"],
       "description": "용인 처인구점과 오산점을 직영으로 운영하는 갑오징어 짬뽕 전문 중식 브랜드 '갑짬뽕'. 과거 '형근씨 갑오징어짬뽕'으로 알려졌던 매장을 갑짬뽕으로 통합해 주식회사 갑짬뽕에프앤비가 운영하고 있습니다. 대표 메뉴는 갑짬뽕(15,000원)과 갑짜장(15,000원), 갑오징어 탕수육이며, 2027년 2월 수원 오목천점 오픈 예정입니다.",
-      "url": "https://gapjjambbong.com/",
+      "url": "https://oh3091-cloud.github.io/gapjjambbong-site/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://gapjjambbong.com/assets/logo-gold-horizontal.png",
+        "url": "https://oh3091-cloud.github.io/gapjjambbong-site/assets/logo-gold-horizontal.png",
         "width": 1461,
         "height": 463
       },
-      "image": "https://gapjjambbong.com/assets/og-image.jpg",
+      "image": "https://oh3091-cloud.github.io/gapjjambbong-site/assets/og-image.jpg",
       "telephone": "+82-31-377-7607",
       "founder": {
         "@type": "Person",
@@ -388,19 +388,19 @@ a{color:inherit}
         }
       ],
       "subOrganization": [
-        { "@id": "https://gapjjambbong.com/#yongin-cheoin" },
-        { "@id": "https://gapjjambbong.com/#osan" }
+        { "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#yongin-cheoin" },
+        { "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#osan" }
       ]
     },
     {
       "@type": ["Restaurant", "LocalBusiness"],
-      "@id": "https://gapjjambbong.com/#yongin-cheoin",
+      "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#yongin-cheoin",
       "name": "갑짬뽕 용인 본점(처인구점)",
       "alternateName": ["갑짬뽕 처인구점", "갑짬뽕 용인점", "형근씨 갑오징어짬뽕 용인점"],
       "description": "갑짬뽕의 용인 본점(처인구점). 경기도 용인시 처인구 포곡읍 성산로 447에 위치한 갑오징어 짬뽕 전문 중식점입니다. 영업시간은 매일 10:30–20:30이며, 평일 브레이크타임은 15:00–16:00(주말·공휴일 없음)입니다.",
-      "parentOrganization": { "@id": "https://gapjjambbong.com/#organization" },
-      "url": "https://gapjjambbong.com/#locations",
-      "image": "https://gapjjambbong.com/assets/og-image.jpg",
+      "parentOrganization": { "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#organization" },
+      "url": "https://oh3091-cloud.github.io/gapjjambbong-site/#locations",
+      "image": "https://oh3091-cloud.github.io/gapjjambbong-site/assets/og-image.jpg",
       "telephone": "+82-507-1402-7607",
       "servesCuisine": ["중식", "짬뽕"],
       "address": {
@@ -466,13 +466,13 @@ a{color:inherit}
     },
     {
       "@type": ["Restaurant", "LocalBusiness"],
-      "@id": "https://gapjjambbong.com/#osan",
+      "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#osan",
       "name": "갑짬뽕 오산점",
       "alternateName": ["갑짬뽕 세교점", "갑짬뽕 오산 세교점", "형근씨 갑오징어짬뽕 오산점"],
       "description": "갑짬뽕의 오산점. 경기도 오산시 독산성로449번길 51 1층(세마역 2번 출구에서 805m)에 위치한 갑오징어 짬뽕 전문 중식점입니다. 영업시간은 매일 10:30–21:00이며, 평일 브레이크타임은 15:00–16:30(주말·공휴일 없음)입니다.",
-      "parentOrganization": { "@id": "https://gapjjambbong.com/#organization" },
-      "url": "https://gapjjambbong.com/#locations",
-      "image": "https://gapjjambbong.com/assets/og-image.jpg",
+      "parentOrganization": { "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#organization" },
+      "url": "https://oh3091-cloud.github.io/gapjjambbong-site/#locations",
+      "image": "https://oh3091-cloud.github.io/gapjjambbong-site/assets/og-image.jpg",
       "telephone": "+82-507-1400-7607",
       "servesCuisine": ["중식", "짬뽕"],
       "address": {
@@ -541,16 +541,16 @@ a{color:inherit}
     },
     {
       "@type": "WebSite",
-      "@id": "https://gapjjambbong.com/#website",
-      "url": "https://gapjjambbong.com/",
+      "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#website",
+      "url": "https://oh3091-cloud.github.io/gapjjambbong-site/",
       "name": "갑짬뽕 공식 브랜드 페이지",
       "inLanguage": "ko-KR",
-      "publisher": { "@id": "https://gapjjambbong.com/#organization" }
+      "publisher": { "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#organization" }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://gapjjambbong.com/#faq",
-      "isPartOf": { "@id": "https://gapjjambbong.com/#website" },
+      "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#faq",
+      "isPartOf": { "@id": "https://oh3091-cloud.github.io/gapjjambbong-site/#website" },
       "mainEntity": [
         {
           "@type": "Question",
